@@ -6,6 +6,8 @@ Keep the fish you catch and show them in aquariums in Nivalis Nights
 
 **[Download v1.1](https://github.com/RetchERez/Nivalis-Aquariums/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/nivalisnights/mods/210) · [Legal notice](LEGAL.md)
 
+![Nivalis Aquariums](images/screenshot-1.jpg)
+
 You need your own copy of Nivalis Nights. The game is not included.
 
 ---
